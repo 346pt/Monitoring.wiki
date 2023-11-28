@@ -13,10 +13,10 @@
 
 ## *Диаграмма вариантов использования*
 
-![avatar](https://trello.com/1/cards/655afab298a47a75c70509a3/attachments/655f0f71ee9a57b506a5449a/download/%D0%B4%D0%B2%D0%B0%D0%B0%D0%B0.png "Текст заголовка логотипа 1")
+![alt-текст](https://trello.com/1/cards/655afab298a47a75c70509a3/attachments/655f0f71ee9a57b506a5449a/download/%D0%B4%D0%B2%D0%B0%D0%B0%D0%B0.png "Текст заголовка логотипа 1")
 
 ## *Диаграмма классов*
 
-![avatar](https://trello.com/1/cards/655afab298a47a75c70509a3/attachments/655f13d636f1d6635b68d372/download/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%60.PNG "Текст заголовка логотипа 1")
+![alt-текст](https://trello.com/1/cards/655afab298a47a75c70509a3/attachments/655f13d636f1d6635b68d372/download/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2%60.PNG "Текст заголовка логотипа 1")
 
 
