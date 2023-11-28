@@ -13,7 +13,6 @@
 
 ## *Диаграмма вариантов использования*
 
-![ДВА](C:\Users\Антисептик\Desktop\d.png)
-
+![alt-текст](https://trello.com/1/cards/655afab298a47a75c70509a3/attachments/655f0f71ee9a57b506a5449a/download/%D0%B4%D0%B2%D0%B0%D0%B0%D0%B0.PNG "Текст заголовка логотипа 1")
 
 
